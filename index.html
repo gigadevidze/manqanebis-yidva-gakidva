@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div class="fillter-by-price">
+        <div class="price-from">
+          <input
+            oninput="changeFilterPrice(value, 'fromInput')"
+            id="fromInput"
+            type="text"
+            placeholder="Price from"
+          />
+          <input
+            id="fromRange"
+            onchange="changeFilterPrice(value, 'fromRange')"
+            type="range"
+            value="0"
+          />
+        </div>
+        <div class="price-to">
+          <input
+            id="toInput"
+            oninput="changeFilterPrice(value, 'toInput')"
+            id="toInput"
+            type="text"
+            placeholder="Price to"
+          />
+          <input
+            onchange="changeFilterPrice(value, 'toRange')"
+            type="range"
+            value="0"
+          />
+        </div>
+        <button onclick="sorting('find')">Filter</button>
+      </div>
+      <div class="sorting">
+        <button onclick="sorting('inc')">დალაგება ფასის ზრდადობით</button>
+        <button onclick="sorting('dec')">დალაგება ფასის კლებადობით</button>
+      </div>
+      <div id="cardContainer" class="card-container"></div>
+    </main>
+
+    <footer></footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

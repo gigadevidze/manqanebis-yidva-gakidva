@@ -1,0 +1,112 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body main {
+  width: 80%;
+  margin: auto;
+}
+body .fillter-by-price {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+body .fillter-by-price input {
+  width: 100%;
+}
+body .fillter-by-price input:nth-child(odd) {
+  padding: 1rem 0rem;
+  outline: none;
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+body .fillter-by-price button {
+  width: 5rem;
+}
+body .fillter-by-price button:hover {
+  cursor: pointer;
+}
+
+body main .sorting {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sorting button {
+  width: 40%;
+  padding: 1rem 0rem;
+  border: none;
+  color: white;
+  border-radius: 0.5rem;
+  font-size: 1.2rem;
+  transition: 0.25s;
+}
+body main .sorting button:nth-child(1) {
+  background-color: green;
+}
+body main .sorting button:nth-child(2) {
+  background-color: red;
+}
+body main .sorting button:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+body main .card-container {
+  width: 100%;
+  margin: 1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+body main .card-container .card {
+  width: 30%;
+  box-shadow: 0rem 0rem 0.5rem 0rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+body main .card-container .top {
+  width: 100%;
+  padding: 10rem 0rem;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+body main .card-container .bottom {
+  padding: 1rem;
+}
+body main .card-container .bottom p {
+  height: 10rem;
+}
+body main .card-container .bottom .title-and-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body main .card-container .bottom .title-and-price .price {
+  font-size: 1.5rem;
+}
+body main .card-container .bottom p {
+  margin: 1rem 0rem;
+}
+
+body main .card-container .bottom button {
+  width: 100%;
+  padding: 1rem 0rem;
+  color: white;
+  background-color: rgb(48, 149, 48);
+  border: none;
+  border-radius: 0.5rem;
+}
+body main .card-container .bottom button:hover {
+  cursor: pointer;
+  background-color: green;
+}
